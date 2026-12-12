@@ -39,7 +39,7 @@
   --shadow-soft:    var(--shadow);
   --field-border:   #7d8995;   /* invoervelden: minimaal 3:1 op wit */
   --content-w:      var(--max-width); /* alle inhoud even breed als header (logo tot menu) */
-  --measure:        68ch;   /* maximale regellengte van lopende tekst (~70 tekens) */
+  --measure:        39rem;  /* vaste leesbreedte (~70 tekens lopende tekst); in rem zodat elk element dezelfde rechterrand heeft */
   --section-y:      clamp(3rem, 6vw, 4.75rem); /* ruimte boven en onder homepage-secties */
 }
 
@@ -526,7 +526,7 @@ strong { font-weight: 600; }
   isolation: isolate;
   background: var(--hp-grad);
   color: #fff;
-  padding: 3rem 0 2.6rem;
+  padding: 3.5rem 0 3rem;
 }
 .page-header .container { max-width: var(--content-w); }
 .page-header h1 {
@@ -543,14 +543,13 @@ strong { font-weight: 600; }
 .breadcrumb li + li::before { content: "\203A" / ""; margin: 0 0.45rem; color: rgba(255, 255, 255, 0.6); }
 .breadcrumb a { color: rgba(255, 255, 255, 0.92); }
 .breadcrumb a:hover { color: #fff; text-decoration: underline; }
-.page-description { color: #fff; margin-top: 0.75rem; font-size: 1.0625rem; max-width: 60ch; }
+.page-description { color: #fff; margin-top: 0.75rem; font-size: 1.0625rem; max-width: 60ch; text-wrap: balance; }
 
 /* Page header with photo (header_image in de front matter) */
 .page-header.has-photo {
   background-color: var(--blue-dark);
   background-size: cover;
   background-position: var(--hdr-pos, center);
-  padding: 4rem 0 3.4rem;
 }
 /* Verloop: donker achter de tekst (links), rechts grotendeels transparant
    zodat de mensen op de foto zichtbaar blijven. Het donkere deel loopt tot
@@ -572,10 +571,13 @@ strong { font-weight: 600; }
    ============================================================ */
 .page-content { position: relative; padding: 3rem 0 4.5rem; font-size: 1.0625rem; }
 .page-content .container { max-width: var(--content-w); }
-.page-content p, .page-content li { text-wrap: pretty; }
-/* Lopende tekst niet breder dan ~70 tekens; foto's, tabellen en rasters
-   mogen de volle breedte gebruiken */
-.page-content .container > :is(p, ul, ol, h2, h3, h4, blockquote, dl, hr, table:not(.theorie-tabel)) { max-width: var(--measure); }
+.page-content p, .page-content li, .flights-intro :is(p, li) { text-wrap: pretty; }
+/* Eén leesbreedte voor alles wat je leest: tekst, koppen, lijsten, citaten,
+   tabellen, meldingen, CTA-blokken en losse foto's (ook een foto in een
+   alinea) houden dezelfde rechterrand. Alleen grote media (video,
+   foto-rijen, kaartrasters, formulieren) gebruiken de volle breedte. */
+.page-content .container > :is(p, ul, ol, h2, h3, h4, blockquote, dl, hr, img, table:not(.theorie-tabel), .notice-box, .incident-cta),
+.flights-intro > :is(p, ul, ol) { max-width: min(100%, var(--measure)); }
 .page-content h2 { text-wrap: balance; }
 .page-content h2 {
   color: var(--blue-dark);
@@ -596,22 +598,25 @@ strong { font-weight: 600; }
 }
 .page-content h2 + h3 { margin-top: 1.25rem; }
 .page-content li { color: var(--text); }
-.page-content a { color: var(--blue); font-weight: 500; }
+.page-content a, .flights-intro a { color: var(--blue); font-weight: 500; }
 /* Tekstlinks herkenbaar onderstreept (niet voor knoppen en kaarten) */
-.page-content .container a:not([class]) {
+.page-content .container a:not([class]),
+.flights-intro a:not([class]) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
   text-decoration-color: rgba(5, 107, 179, 0.4);
   transition: color var(--transition), text-decoration-color var(--transition);
 }
-.page-content .container a:not([class]):hover { color: var(--blue-dark); text-decoration-color: currentColor; }
+.page-content .container a:not([class]):hover,
+.flights-intro a:not([class]):hover { color: var(--blue-dark); text-decoration-color: currentColor; }
 /* Knoppen in content: witte tekst (de linkkleur hierboven wint anders) */
 .page-content a.btn { color: #fff; font-weight: 600; text-decoration: none; }
 .page-content a.btn-outline { color: var(--blue); border-color: var(--blue); }
 
 /* Lijsten: tekstkleur, blauwe stip als opsommingsteken */
 .page-content .container > ul,
+.flights-intro > ul,
 .page-content blockquote > ul,
 .page-content .container li > ul {
   list-style: none;
@@ -619,9 +624,11 @@ strong { font-weight: 600; }
   margin: 0.75rem 0 1.25rem;
 }
 .page-content .container > ul > li,
+.flights-intro > ul > li,
 .page-content blockquote > ul > li,
 .page-content .container li > ul > li { position: relative; margin-bottom: 0.4rem; }
 .page-content .container > ul > li::before,
+.flights-intro > ul > li::before,
 .page-content blockquote > ul > li::before,
 .page-content .container li > ul > li::before {
   content: "";
@@ -674,14 +681,25 @@ strong { font-weight: 600; }
   color: var(--text);
 }
 .page-content blockquote p:last-child { margin-bottom: 0; }
-.page-content p.note {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-  background: var(--bg-light);
-  border: 1px solid var(--hp-line);
+/* Meldingsblokken: één basis (leesbreedte, 1rem, zelfde padding en afronding)
+   met twee varianten. Info (blauwtint): .note, .kalender-vliegdagen.
+   Waarschuwing (rood): .notice-box, .kalender-concept. */
+.page-content :is(.note, .notice-box, .kalender-vliegdagen, .kalender-concept) {
+  max-width: var(--measure);
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.15rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--hp-pill);
+  border: 1px solid #cfe1f1;
   border-radius: var(--radius-lg);
-  padding: 0.75rem 1rem;
 }
+.page-content :is(.notice-box, .kalender-concept) { background: #fdf1f1; border-color: #f3c9cb; }
+.page-content :is(.notice-box, .kalender-concept) strong { color: var(--red-dark); }
+/* Twee meldingen direct onder elkaar: minder ruimte ertussen */
+.page-content :is(.note, .notice-box, .kalender-vliegdagen, .kalender-concept):has(+ :is(.note, .notice-box, .kalender-vliegdagen, .kalender-concept)) { margin-bottom: 0.8rem; }
+.page-content :is(.note, .notice-box, .kalender-vliegdagen, .kalender-concept) + :is(.note, .notice-box, .kalender-vliegdagen, .kalender-concept) { margin-top: 0.8rem; }
 .page-content hr { border: 0; border-top: 1px solid var(--hp-line); margin: 2.25rem 0; }
 
 /* Inline photo in content */
@@ -789,12 +807,26 @@ strong { font-weight: 600; }
    ============================================================ */
 .child-pages {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   margin-top: 2rem;
 }
+/* Kaartrasters (sectiekaarten en theorievakken): 2 naast elkaar op een
+   tablet, 3 op een breed scherm. Een onvolledige laatste rij staat
+   gecentreerd, zodat er nooit een gat of een losse brede kaart ontstaat.
+   Truc: het raster heeft twee keer zoveel kolommen en elke kaart beslaat er twee. */
+.theorie-vakgrid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) {
+  :is(.child-pages, .theorie-vakgrid) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  :is(.child-pages, .theorie-vakgrid) > * { grid-column: span 2; }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  :is(.child-pages, .theorie-vakgrid) > :last-child:nth-child(odd) { grid-column: 2 / span 2; }
+}
 @media (min-width: 900px) {
-  .child-pages { grid-template-columns: repeat(3, minmax(0, 1fr)); } /* altijd 3 naast elkaar, net als de ledenkaarten */
+  :is(.child-pages, .theorie-vakgrid) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  :is(.child-pages, .theorie-vakgrid) > :last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
+  :is(.child-pages, .theorie-vakgrid) > :nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
 }
 .child-page-card {
   position: relative;
@@ -816,10 +848,6 @@ strong { font-weight: 600; }
 .child-page-card p { font-size: 0.9rem; line-height: 1.55; color: var(--text-muted); margin: 0 0 1rem; }
 .child-page-card .read-more { margin-top: auto; font-size: 0.875rem; color: var(--blue); font-weight: 600; }
 .child-page-card:hover .read-more { color: var(--blue-dark); text-decoration: underline; text-underline-offset: 3px; }
-/* Een losse laatste kaart in een rij van drie neemt de volle breedte */
-@media (min-width: 1000px) {
-  .child-page-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
-}
 
 /* ============================================================
    CONTACT
@@ -851,16 +879,6 @@ strong { font-weight: 600; }
 .page-content .contact-detail-text a { color: var(--blue); }
 .map-embed { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--hp-line); }
 .map-embed iframe { display: block; width: 100%; height: 300px; border: none; }
-.notice-box {
-  background: #fdf1f1;
-  border: 1px solid #f3c9cb;
-  border-radius: var(--radius-lg);
-  padding: 1rem 1.25rem;
-  font-size: 0.95rem;
-  margin-top: 1.5rem;
-  color: var(--text);
-}
-.notice-box strong { color: var(--red-dark); }
 /* Kaart (Mapbox): nette achtergrond zolang er geen kaart is (lokaal geen token) */
 .mapbox-map {
   width: 100%;
@@ -1032,8 +1050,7 @@ body.nav-open { overflow: hidden; }
     background: rgba(255, 255, 255, 0.1);
   }
 
-  .page-header { padding: 2.1rem 0 1.85rem; }
-  .page-header.has-photo { padding: 2.75rem 0 2.25rem; }
+  .page-header { padding: 2.5rem 0 2.1rem; }
   .page-content { padding: 2.25rem 0 3.5rem; }
   .photo-row { grid-template-columns: 1fr; }
 }
@@ -1041,7 +1058,13 @@ body.nav-open { overflow: hidden; }
 @media (max-width: 600px) {
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.75rem 1.25rem; }
   .footer-bottom { flex-direction: column; }
-  .page-content p, .page-content li { hyphens: auto; }
+  .page-content p, .page-content li, .flights-intro :is(p, li) {
+    hyphens: auto;
+    /* korte woorden (september, gewoon) niet afbreken */
+    hyphenate-limit-chars: 10 4 4;
+    -webkit-hyphenate-limit-before: 4;
+    -webkit-hyphenate-limit-after: 4;
+  }
   .page-content h2 { font-size: 1.45rem; margin-top: 2.25rem; }
 
   /* Fotokop op telefoon: tekst op effen blauw, de hele foto (2,4:1) als
@@ -1077,11 +1100,12 @@ body.nav-open { overflow: hidden; }
   padding: 0 1.5rem;
 }
 
-/* Intro paragraph above the date picker */
+/* Intro boven de tabs: zelfde typografie, leesbreedte, opsomming en links
+   als de lopende tekst van andere pagina's (.page-content) */
 .flights-intro {
   margin-bottom: 2.5rem;
   color: var(--text);
-  line-height: 1.6;
+  font-size: 1.0625rem;
 }
 .flights-intro p:last-child { margin-bottom: 0; }
 
@@ -1238,18 +1262,18 @@ body.nav-open { overflow: hidden; }
   font-size: 1rem;
   padding: 0.85rem 1.75rem;
 }
+/* Slotje inline, zodat het bij twee regels gewoon met de tekst meeloopt */
 .page-content .incident-cta-sub {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
   margin: 0.8rem 0 0;
   font-size: 0.85rem;
   color: var(--text-muted);
+  text-wrap: balance;
 }
 .incident-cta-sub::before {
   content: "";
-  flex: none;
+  display: inline-block;
+  vertical-align: -0.1em;
+  margin-right: 0.4rem;
   width: 14px;
   height: 14px;
   background: no-repeat center / 14px 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2357585e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 8 0v4'/%3E%3C/svg%3E");
@@ -1719,10 +1743,12 @@ body.nav-open { overflow: hidden; }
   min-height: 100px;
 }
 
+/* Verzendknop: een gewone knop (zelfde maat als .btn elders), niet formulierbreed */
 .hoogvliegers-form .btn-primary {
-  width: 100%;
-  padding: 0.85rem 1.5rem;
-  font-size: 1rem;
+  display: inline-block;
+  padding: 0.75rem 1.85rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
   font-weight: 600;
   border: none;
   cursor: pointer;
@@ -1746,15 +1772,8 @@ body.nav-open { overflow: hidden; }
 }
 
 /* Jaarkalender (/onze-club/jaarkalender/) */
-.kalender-concept, .kalender-vliegdagen, .kalender-winter { max-width: var(--measure); }
-.kalender-vliegdagen {
-  background: var(--hp-pill);
-  border: 1px solid #cfe1f1;
-  border-radius: var(--radius-lg);
-  padding: 0.85rem 1.1rem;
-  margin: 0 0 0.8rem;
-  font-size: 0.95rem;
-}
+.kalender-winter { max-width: var(--measure); }
+/* .kalender-concept en .kalender-vliegdagen: zie Meldingsblokken */
 .kalender-legenda {
   display: flex;
   flex-wrap: wrap;
@@ -1967,8 +1986,7 @@ body.nav-open { overflow: hidden; }
 .theorie-kop { margin-top: 1.5rem; }
 .theorie-vakgrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 0.8rem;
+  gap: 0.8rem; /* kolommen: zie Kaartrasters */
   margin: 1rem 0;
 }
 .theorie-vakkaart {
@@ -2229,11 +2247,14 @@ body.nav-open { overflow: hidden; }
 /* Brede schermen: foto rechts naast beschrijving en specificaties, zodat de foto niet opgerekt wordt */
 @media (min-width: 900px) {
   .page-vloot .page-content .container > img { float: right; width: calc(50% - 1rem); margin: 0.25rem 0 1.5rem 2rem; }
-  .page-vloot .page-content h2, .page-vloot .page-content h3 { clear: both; }
+  /* Alleen een nieuw toestel (kop + metaregel + foto) begint onder de vorige
+     foto; tussenkoppen bij de lier lopen gewoon naast de foto door. */
+  .page-vloot .page-content h2, .page-vloot .page-content h3:has(+ p + img) { clear: both; }
   .page-vloot .page-content .container::after { content: ""; display: block; clear: both; }
 }
-.page-vloot .page-content h3 + p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem; }
-.page-vloot .page-content h3 + p strong { color: var(--blue-dark); }
+/* Metaregel (callsign, bouwjaar) alleen bij een toestel: de alinea direct voor de foto */
+.page-vloot .page-content h3 + p:has(+ img) { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+.page-vloot .page-content h3 + p:has(+ img) strong { color: var(--blue-dark); }
 .page-vloot .page-content .container > img + p + ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2265,6 +2286,7 @@ body.nav-open { overflow: hidden; }
 
 /* FAQ: vragen als rustige koppen met wat extra lucht ertussen */
 .page-faq .page-content .container > h3 { margin-top: 2rem; }
+.page-faq .page-content .container > h3:first-child { margin-top: 0; }
 .page-faq .page-content hr { margin: 1.75rem 0 0; }
 
 /* Contact: kaart iets compacter naast de gegevens */
@@ -2451,17 +2473,6 @@ body.nav-open { overflow: hidden; }
   .hp-final-actions .btn { text-align: center; }
 }
 
-/* Jaarkalender: melding zolang de kalender een concept is */
-.kalender-concept {
-  background: #fff3cd;
-  border: 1px solid #f0d77a;
-  border-radius: var(--radius-lg);
-  padding: 0.85rem 1.1rem;
-  margin: 0 0 0.8rem;
-  font-size: 0.95rem;
-  color: #5c4500;
-}
-.kalender-concept strong { color: #5c4500; }
 .page-content .ka-concept {
   margin: 0.25rem 0 0;
   padding: 0.45rem 0.75rem 0.2rem;
