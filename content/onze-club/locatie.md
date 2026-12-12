@@ -1,8 +1,8 @@
 ---
 title: "Locatie"
 description: "ZC Flevo vliegt vanuit Vliegveld Terlet bij Arnhem."
-header_image: "/images/kop-locatie.jpg"
-header_position: "50% 45%"
+header_image: "/images/terlet-ls4b-vlucht.jpg"
+header_position: "50% 55%"
 menu:
   main:
     parent: "onze-club"
@@ -20,7 +20,9 @@ Zweefvliegclub Flevo vliegt vanaf het **Nationaal Zweefvliegcentrum Terlet**, ge
 
 Maak **altijd eerst een afspraak per mail** voordat je een bezoek brengt: {{< email >}}
 
-Betreed het vliegveld **niet zelfstandig**. Bij aankomst op de parkeerplaats bel je {{< veldtelefoon >}}, dan halen we je op en begeleiden je veilig naar de startplaats.
+<div class="notice-box">
+  Betreed het vliegveld <strong>niet zelfstandig</strong>. Bij aankomst op de parkeerplaats bel je {{< veldtelefoon >}}, dan halen we je op en begeleiden je veilig naar de startplaats.
+</div>
 
 ## Bereikbaarheid
 
