@@ -187,12 +187,31 @@
         </div>
         <a class="hp-link-more" href="{{ $testi.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $testi.cta_text }} <span aria-hidden="true">→</span></a>
       </div>
-      <div class="testimonials-grid">
-        {{- range $testi.items }}
-        <figure class="testimonial-card">
-          <blockquote class="testimonial-quote">{{ .quote }}</blockquote>
-          <figcaption class="testimonial-author"><img class="testimonial-avatar" loading="lazy" decoding="async" src="{{ .avatar | strings.TrimPrefix "/" | relURL }}" alt="Portret van {{ .name }}" width="64" height="64"><div><div class="testimonial-name">{{ .name }}</div><div class="testimonial-role">{{ .role }}</div></div></figcaption>
+      <div class="hp-voices-grid">
+        {{- range $i, $t := $testi.items }}
+        {{- if eq $i 0 }}
+        <figure class="hp-voice-main">
+          <img class="hp-voice-photo" loading="lazy" decoding="async" src="{{ $t.avatar | strings.TrimPrefix "/" | relURL }}" alt="Portret van {{ $t.name }}" width="180" height="180">
+          <div>
+            <blockquote class="hp-voice-quote">{{ $t.quote }}</blockquote>
+            <figcaption class="hp-voice-who"><b>{{ $t.name }}</b> · {{ $t.role }}</figcaption>
+          </div>
         </figure>
+        {{- if gt (len $testi.items) 1 }}
+        <div class="hp-voice-list">
+        {{- end }}
+        {{- else }}
+          <figure class="hp-voice">
+            <img class="hp-voice-avatar" loading="lazy" decoding="async" src="{{ $t.avatar | strings.TrimPrefix "/" | relURL }}" alt="Portret van {{ $t.name }}" width="56" height="56">
+            <div>
+              <blockquote class="hp-voice-text">{{ $t.quote }}</blockquote>
+              <figcaption class="hp-voice-who"><b>{{ $t.name }}</b> · {{ $t.role }}</figcaption>
+            </div>
+          </figure>
+        {{- end }}
+        {{- end }}
+        {{- if gt (len $testi.items) 1 }}
+        </div>
         {{- end }}
       </div>
     </div>
