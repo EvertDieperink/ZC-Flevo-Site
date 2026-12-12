@@ -2295,7 +2295,7 @@ body.nav-open { overflow: hidden; }
 .hp-link-more:hover { color: var(--blue-dark); text-underline-offset: 3px; }
 
 /* Hero: wisselende foto's (crossfade via home.js) */
-.hp-hero { height: 400px; padding: 0; isolation: isolate; }
+.hp-hero { height: clamp(480px, 34vw, 640px); padding: 0; isolation: isolate; }
 .hp-hero-slides { position: absolute; inset: 0; z-index: 0; }
 .hp-hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s ease; }
 .hp-hero-slide.is-active { opacity: 1; }

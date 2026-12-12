@@ -42,11 +42,11 @@ hero_images:
     shade: "warm"
     alt: "Silhouet van een zweefvliegtuig voor een gouden zonsondergang"
   - src: "landing-heide-8k.jpg"
-    position: "50% 29%"
+    position: "50% 38%"
     position_mobile: "52% 50%"
     alt: "Een wit zweefvliegtuig vliegt laag over het gras van de heide tegen een strakblauwe lucht"
   - src: "lierstart-ls7wl.jpg"
-    position: "50% 62%"
+    position: "50% 50%"
     position_mobile: "42% 50%"
     alt: "Een lid van ZC Flevo in de cockpit van de LS7-wl tijdens een lierstart"
 
