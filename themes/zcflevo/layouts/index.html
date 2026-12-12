@@ -140,7 +140,7 @@
               {{- end }}
             </div>
           </div>
-          <a class="hp-link-more" href="{{ $pricing.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $pricing.cta_text }} <span aria-hidden="true">→</span></a>
+          <a class="btn btn-blue hp-step-btn" href="{{ $pricing.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $pricing.cta_text }}</a>
         </li>
 
         <!-- Stap 3: opleiding tot brevet -->
@@ -185,7 +185,7 @@
           <h2 id="hp-leden-title" class="hp-section-title">{{ $testi.title }}</h2>
           {{ with $testi.subtitle }}<p class="hp-sub-t">{{ . }}</p>{{ end }}
         </div>
-        <a class="hp-link-more" href="{{ $testi.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $testi.cta_text }} <span aria-hidden="true">→</span></a>
+        <a class="btn btn-blue" href="{{ $testi.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $testi.cta_text }}</a>
       </div>
       <div class="hp-voices-grid">
         {{- range $i, $t := $testi.items }}

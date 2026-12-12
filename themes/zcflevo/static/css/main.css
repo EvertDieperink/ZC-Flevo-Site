@@ -2291,8 +2291,6 @@ body.nav-open { overflow: hidden; }
 .hp-home .hp-section-title { font-size: clamp(1.6rem, 2.4vw, 1.9rem); line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 1rem; text-wrap: balance; }
 .hp-home .btn svg { width: 1em; height: 1em; margin-left: 0.4rem; vertical-align: -0.15em; transition: transform var(--transition); }
 .hp-home .btn:hover svg { transform: translateX(3px); }
-.hp-link-more { font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; }
-.hp-link-more:hover { color: var(--blue-dark); text-underline-offset: 3px; }
 
 /* Hero: wisselende foto's (crossfade via home.js) */
 .hp-hero { height: clamp(480px, 34vw, 640px); padding: 0; isolation: isolate; }
@@ -2340,7 +2338,7 @@ body.nav-open { overflow: hidden; }
 @media (min-width: 861px) { .hp-home .hp-step h3 { min-height: 2.6em; } }
 .hp-step-nr { flex: none; color: var(--blue); font-weight: 800; font-variant-numeric: tabular-nums; }
 .hp-step p { font-size: 0.975rem; line-height: 1.6; margin: 0 0 1rem; }
-.hp-step .btn { padding: 0.65rem 1.5rem; }
+.hp-step-btn { margin-top: 1.25rem; }
 
 /* Kleine feitjes (stage: starts/dagen/prijs; opleiding: leeftijden) */
 .hp-facts { display: flex; flex-wrap: wrap; margin: 0 0 0.75rem; }
