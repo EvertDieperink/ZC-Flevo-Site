@@ -134,8 +134,9 @@
                   <div><dt>{{ $tab.knvvl_label }}</dt><dd>{{ $tab.knvvl }}</dd></div>
                   <div class="hp-total"><dt>{{ $tab.total_label }}</dt><dd>{{ $tab.total }}</dd></div>
                 </dl>
-                {{ with $tab.installments }}<p class="hp-cost-month">Indicatief: {{ . }}</p>{{ end }}
-                {{ with $tab.note }}<p class="hp-cost-note">{{ . }}</p>{{ end }}
+                {{- /* "± €96,60": vaste spatie na ±, zodat het teken niet los van het bedrag breekt */}}
+                {{ with $tab.installments }}<p class="hp-cost-month">Indicatief: {{ replaceRE `([€±]) ` "${1}\u00a0" . }}</p>{{ end }}
+                {{ with $tab.note }}<p class="hp-cost-note">{{ replaceRE `([€±]) ` "${1}\u00a0" . }}</p>{{ end }}
               </div>
               {{- end }}
             </div>

@@ -1,0 +1,10 @@
+{{- /* Vaste spatie na "€" en "±" voor een bedrag ("€ 180", "± € 225"), zodat
+       het teken nooit los van het bedrag op een nieuwe regel komt. Werkt alleen
+       op tekst tussen tags (het patroon begint na een ">"), dus nooit in
+       attributen. Elke ronde pakt per tekststuk één treffer; zes rondes is
+       ruim genoeg voor een alinea vol bedragen. */ -}}
+{{- $html := string . -}}
+{{- range seq 6 -}}
+  {{- $html = replaceRE `(>[^<>]*?)(€|±) ([0-9€])` "${1}${2}&nbsp;${3}" $html -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}
