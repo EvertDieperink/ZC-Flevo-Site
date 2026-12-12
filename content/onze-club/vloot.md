@@ -1,5 +1,5 @@
 ---
-title: "Onze Vloot"
+title: "Onze vloot"
 description: "ZC Flevo beschikt over zeven zweefvliegtuigen voor training en prestaties."
 header_image: "/images/kop-vloot.jpg"
 header_position: "50% 40%"
@@ -77,7 +77,7 @@ Een wedstrijdtoestel met waterballast voor extra prestaties. Voorbehouden voor b
 - **Gebruik:** Competitie, gevorderde XC vluchten
 - **Bijzonderheid:** Waterballast voor optimale prestaties
 
-## Tweepersoons Prestatiemachines
+## Tweepersoons prestatiemachines
 
 ### Duo Discus XLT (PH-1571)
 **Callsign:** YD | **Bouwjaar:** 2016
@@ -118,7 +118,7 @@ De elektrische lier trekt het zweefvliegtuig via twee **Dyneema-kabels** omhoog 
 - **Efficiënt:** Twee kabels betekenen opeenvolgende starts zonder wachttijd
 - **Toegankelijk:** Ideaal voor beginnende en gevorderde piloten
 
-### Dyneema-Kabels
+### Dyneema-kabels
 De twee kabels bestaan uit **Dyneema**, een zeer sterke synthetische vezel die:
 - Veel sterker is dan staal van dezelfde dikte
 - Zeer duurzaam en weerbestendig

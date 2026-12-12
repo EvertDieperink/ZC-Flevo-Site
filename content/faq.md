@@ -28,8 +28,6 @@ faqs:
     a: "Vanaf 14 jaar mag je bij ZC Flevo beginnen met de zweefvliegopleiding. In het begin ga je altijd mee met een gecertificeerde instructeur. Zodra de instructeurs vinden dat je het zelf kunt, mag je alleen vliegen (in vakjargon: solo), ook dat mag al vanaf 14 jaar. Dat besluit wordt nooit door één persoon genomen: het hele instructeursteam bespreekt of het volledige trainingsprogramma is doorlopen en ondertekend, en een leerling gaat pas alleen de lucht in als iedereen het er over eens is dat het veilig is. De minimumleeftijd voor het officiële vliegbrevet is 16 jaar."
 ---
 
-## Veelgestelde Vragen
-
 ### Hoe ziet een vliegdag eruit?
 
 Een vliegdag begint rond **9:00 uur** met een briefing over het weer en de veiligheid. Om ongeveer 10:30 uur zijn de vliegtuigen geassembleerd en geïnspecteerd voor de eerste vluchten.

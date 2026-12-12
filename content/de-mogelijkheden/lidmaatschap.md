@@ -13,7 +13,7 @@ menu:
 
 Zweefvliegen is een betaalbare hobby. Doordat de club volledig door de leden zelf wordt gerund, zijn de kosten laag in vergelijking met bijvoorbeeld gemotoriseerde luchtvaart.
 
-## De Opleiding
+## De opleiding
 
 Iedereen die bij ZC Flevo wil leren vliegen begint met de [kennismakingsstage](/de-mogelijkheden/kennismakingsstage/): twee vliegdagen waarin je 6 instructiestarts maakt en de club leert kennen. Daarna vervolg je als nieuw lid de vliegopleiding onder begeleiding van onze instructeurs.
 
@@ -84,7 +84,7 @@ Het KNVVL-lidmaatschap is verplicht en regelt onder andere je verzekering.
 
 > Dit zijn de **tarieven voor 2026**. De KNVVL stelt jaarlijks nieuwe bedragen vast; in volgende jaren kunnen deze tarieven dus wijzigen.
 
-### LAPL Medical Keuring
+### LAPL medical keuring
 
 Om alleen te mogen vliegen heb je een geldige LAPL-medical nodig (Light Aircraft Pilot Licence medical). Tijdens de instructieperiode is deze keuring nog niet vereist. Het is een eenvoudig medisch onderzoek bij een erkende vliegarts. Kosten: **± € 200 tot 250**.
 
