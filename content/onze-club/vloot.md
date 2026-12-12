@@ -104,7 +104,7 @@ Prestatie-tweezitter voor gevorderde vliegers. Voorbehouden voor gebreveteerde l
 - **Beste glijgetal:** 46,5 (bij 100 km/h)
 - **Gebruik:** Cross-country, competitie (SPL vereist)
 
-## Startmethode: Elektrische Lier (ESW-2b)
+## Startmethode: elektrische lier (ESW-2b)
 
 <img src="{{< url "/images/vloot-lier.jpg" >}}" alt="De elektrische lier (ESW-2b) van ZC Flevo" loading="lazy">
 
