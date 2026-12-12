@@ -45,11 +45,9 @@
   <meta name="twitter:image" content="{{ "/images/deelbeeld.jpg" | absURL }}">
 
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
-  {{- /* Homepage: eigen script (homepage-klassen beginnen met hp-, CSS staat
-         onderaan main.css). De hp-js-klasse zet de fade-in-animaties alleen
-         aan als JS werkt. */}}
-  {{ if .IsHome }}<script>document.documentElement.classList.add('hp-js')</script>
-  <script src="{{ "js/home.js" | relURL }}" defer></script>{{ end }}
+  {{- /* Homepage: eigen script voor de wisselende hero-foto's
+         (homepage-klassen beginnen met hp-, CSS staat onderaan main.css). */}}
+  {{ if .IsHome }}<script src="{{ "js/home.js" | relURL }}" defer></script>{{ end }}
 
   {{ if .Params.has_map }}{{ partial "mapbox-head.html" . }}{{ end }}
   {{ if .Params.has_flights }}<script src="{{ "js/vliegdagen.js" | relURL }}" defer></script>{{ end }}
