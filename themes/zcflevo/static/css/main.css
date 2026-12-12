@@ -2344,7 +2344,6 @@ body.nav-open { overflow: hidden; }
 
 /* Welkom: links kop en eerste alinea, rechts de rest van de body */
 .hp-welcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
-.hp-welcome strong { color: var(--blue-dark); }
 .hp-welcome-lead p { font-size: 1.1875rem; line-height: 1.6; margin: 0; max-width: 34em; }
 .hp-welcome-body { padding-top: 0.35rem; }
 .hp-welcome-body p { margin: 0 0 1rem; max-width: var(--measure); }
@@ -2414,7 +2413,7 @@ body.nav-open { overflow: hidden; }
 /* Leden vertellen: een groot verhaal, de rest als rustige lijst ernaast */
 .hp-voices-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(2rem, 5vw, 3.5rem); align-items: start; }
 .hp-voice-main { margin: 0; display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 1.75rem; align-items: start; }
-.hp-voice-photo { width: 180px; height: 180px; object-fit: cover; border-radius: var(--radius-lg); }
+.hp-voice-photo { width: 180px; height: 180px; object-fit: cover; border-radius: var(--radius-lg); background: var(--bg-light); }
 .hp-voice-quote { margin: 0; font-size: clamp(1.2rem, 1.6vw, 1.4rem); line-height: 1.45; font-weight: 600; color: var(--blue-dark); text-wrap: pretty; }
 .hp-voice-quote::before { content: "\201C"; } .hp-voice-quote::after { content: "\201D"; }
 .hp-voice-who { margin-top: 0.9rem; font-size: 0.95rem; color: var(--text-muted); }
@@ -2422,7 +2421,7 @@ body.nav-open { overflow: hidden; }
 .hp-voice-list { display: grid; }
 .hp-voice { margin: 0; padding: 1.25rem 0; border-top: 1px solid var(--border, #dde3e8); display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 1rem; }
 .hp-voice:last-child { border-bottom: 1px solid var(--border, #dde3e8); }
-.hp-voice-avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+.hp-voice-avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: var(--bg-light); }
 .hp-voice-text { margin: 0; font-size: 0.975rem; line-height: 1.6; color: var(--text-muted); }
 .hp-voice-text::before { content: "\201C"; } .hp-voice-text::after { content: "\201D"; }
 .hp-voice .hp-voice-who { margin-top: 0.5rem; }
@@ -2464,8 +2463,9 @@ body.nav-open { overflow: hidden; }
   .hp-hero-img { object-position: var(--pos-m, var(--pos, 50% 50%)); }
   .hp-hero-slide .hp-hero-shade,
   .hp-hero-slide[data-shade="warm"] .hp-hero-shade { background: linear-gradient(180deg, rgba(26,58,92,.68) 0%, rgba(26,58,92,.24) 42%, rgba(0,0,0,0) 56%, rgba(26,58,92,.6) 100%); }
-  .hp-hero .hero-buttons { margin-top: auto; }
-  .hp-step .btn { width: 100%; text-align: center; }
+  .hp-hero .hero-buttons { margin-top: auto; align-self: stretch; flex-direction: column; align-items: stretch; }
+  /* Alle losse knoppen op de homepage op een telefoon even breed: de volle breedte */
+  .hp-home .btn { width: 100%; max-width: none; text-align: center; }
   .hp-welcome-lead p { font-size: 1.0625rem; }
   .hp-final-img { object-position: var(--pos-m, var(--pos, 50% 50%)); }
   .hp-final::before { background: linear-gradient(180deg, rgba(35,86,150,.92) 0%, rgba(5,107,179,.84) 60%, rgba(5,107,179,.55) 100%); }
