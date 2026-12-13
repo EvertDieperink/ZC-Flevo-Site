@@ -846,6 +846,9 @@ strong { font-weight: 600; }
   background: var(--hp-pill) no-repeat center / 44px 44px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23056BB3' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='.55'%3E%3Cpath d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E");
 }
 
+/* Kaart op de Locatie-pagina: even breed als de tekst */
+.page-locatie .mapbox-map { max-width: var(--measure); height: 300px; margin: 1.25rem 0 0.5rem; }
+
 /* ============================================================
    FOOTER
    ============================================================ */
