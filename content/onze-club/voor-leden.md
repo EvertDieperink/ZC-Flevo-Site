@@ -18,7 +18,7 @@ Alle clubdocumenten staan in onze gedeelde SharePoint-map: **roosters**, **papie
 
 <div class="incident-cta">
   <a href="https://zweefvliegclubflevo.sharepoint.com/:f:/s/team_leden/IgDe2EGarg4GSovjSRhoh3BHAZqccViAEGSnKJXWblRYIZ8?e=SZ1fma" target="_blank" rel="noopener" class="btn btn-primary">
-    Bestanden voor leden →
+    Bestanden voor leden
   </a>
   <p class="incident-cta-sub">SharePoint &middot; inloggen vereist</p>
 </div>
@@ -36,7 +36,7 @@ Op de CCT-site kun je:
 
 <div class="incident-cta">
   <a href="https://www.cctsite.nl/" target="_blank" rel="noopener" class="btn btn-primary">
-    Naar de CCT-site →
+    Naar de CCT-site
   </a>
   <p class="incident-cta-sub">cctsite.nl &middot; aparte inloggegevens van de club</p>
 </div>

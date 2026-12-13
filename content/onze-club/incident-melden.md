@@ -20,7 +20,7 @@ Voor zowel een melding aan de club / sector als een wettelijke melding aan ABL &
 
 <div class="incident-cta">
   <a href="https://melden.zweefvliegen.vliegveiligheid.nl" target="_blank" rel="noopener" class="btn btn-primary">
-    Naar het meldformulier →
+    Naar het meldformulier
   </a>
   <p class="incident-cta-sub">melden.zweefvliegen.vliegveiligheid.nl</p>
 </div>

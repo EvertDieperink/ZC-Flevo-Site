@@ -113,7 +113,7 @@ De geldigheidsduur is afhankelijk van je leeftijd:
 
 Als vereniging gaan we elk jaar tegen kostprijs op kamp, met een gezellige groep een actieve vakantie in binnen- of buitenland. We nemen onze eigen vliegtuigen mee en maken er een of meerdere weken vakantie van.
 
-[Meer over vliegkampen →](/de-mogelijkheden/buitenlandkampen/)
+[Meer over vliegkampen](/de-mogelijkheden/buitenlandkampen/)
 
 ## Aanmelden
 

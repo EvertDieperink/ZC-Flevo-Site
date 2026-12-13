@@ -23,7 +23,6 @@
 {{- $welcomeRest := replaceRE $leadRE "" (string .Content) 1 -}}
 
 {{- /* Pijltje achter rode knoppen */ -}}
-{{- $arrow := `<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>` | safeHTML -}}
 
 <div class="hp-home">
 
@@ -46,7 +45,7 @@
       <h1 id="hp-hero-title">{{ if gt (len $titleParts) 1 }}{{ index $titleParts 0 }}{{ trim $sep " " }}<span>{{ delimit (after 1 $titleParts) $sep }}</span>{{ else }}{{ $heroTitle }}{{ end }}</h1>
       <p class="hp-hero-sub">{{ .Params.hero_subtitle | default .Site.Params.description }}</p>
       <div class="hero-buttons">
-        {{- partial "hp-buttons.html" (dict "buttons" .Params.hero_buttons "arrow" "") }}
+        {{- partial "hp-buttons.html" (dict "buttons" .Params.hero_buttons) }}
       </div>
     </div>
     {{- if gt (len .Params.hero_images) 1 }}
@@ -95,7 +94,7 @@
           </dl>
           {{- end }}
           <p>{{ $stageText }}</p>
-          <a class="btn btn-primary" href="{{ $callout.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $callout.cta_text }} {{ $arrow }}</a>
+          <a class="btn btn-primary" href="{{ $callout.cta_url | strings.TrimPrefix "/" | relURL }}">{{ $callout.cta_text }}</a>
         </li>
 
         <!-- Stap 2: lid worden, met de kosten (Senior/Junior werkt zonder JS via radio's) -->
@@ -217,7 +216,7 @@
       <h2 id="hp-final-title">{{ $closing.title }}</h2>
       <p>{{ $closing.text_before }} <a href="mailto:{{ $email }}">{{ $email }}</a> {{ $closing.text_after }}</p>
       <div class="hp-final-actions">
-        {{- partial "hp-buttons.html" (dict "buttons" (.Params.closing_buttons | default .Params.hero_buttons) "arrow" $arrow) }}
+        {{- partial "hp-buttons.html" (dict "buttons" (.Params.closing_buttons | default .Params.hero_buttons)) }}
       </div>
     </div>
   </section>
@@ -229,7 +228,7 @@
 {{- define "partials/hp-buttons.html" -}}
   {{- range .buttons -}}
     {{- if eq .style "primary" }}
-        <a class="btn btn-primary" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }} {{ $.arrow }}</a>
+        <a class="btn btn-primary" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }}</a>
     {{- else if eq .style "link" }}
         <a class="hp-hero-link" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }}</a>
     {{- else }}

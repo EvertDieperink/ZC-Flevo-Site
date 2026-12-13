@@ -82,11 +82,11 @@ welcome_label: "Welkom"
 welcome_title: "Welkom bij Zweefvliegclub Flevo"
 
 # --------------------------------------------------------------------------
-# VLIEGROUTE: "Van nieuwsgierig naar brevet", met drie waypoints
+# VLIEGROUTE: "Van eerste start tot brevet", met drie stappen
 # --------------------------------------------------------------------------
 route:
   label: "Wat biedt ZC Flevo?"
-  title: "Van nieuwsgierig naar brevet"
+  title: "Van eerste start tot brevet"
   start_label: "Start"
   finish_label: "Brevet"
   finish_title: "Bestemming bereikt: zweefvliegpiloot"
@@ -210,7 +210,7 @@ testimonials:
 # --------------------------------------------------------------------------
 closing:
   label: "Je volgende stap"
-  title: "Klaar voor waypoint 1?"
+  title: "Kom een keer kijken op Terlet"
   text_before: "Neem contact op via"
   text_after: "of lees meer op deze site."
   image: "boven-meer.jpg"
