@@ -29,7 +29,9 @@
 
   <!-- HERO -->
   {{- $heroTitle := .Params.hero_title | default .Site.Title -}}
-  {{- $titleParts := split $heroTitle ". " }}
+  {{- /* Een punt of vraagteken gevolgd door een spatie zet de rest van de titel op een nieuwe regel. */}}
+  {{- $sep := cond (in $heroTitle "? ") "? " ". " }}
+  {{- $titleParts := split $heroTitle $sep }}
   <section class="hero hp-hero" id="hp-hero" aria-labelledby="hp-hero-title">
     <div class="hp-hero-slides">
       {{- range $i, $s := .Params.hero_images }}
@@ -41,10 +43,10 @@
       {{- end }}
     </div>
     <div class="container hero-content hp-hero-content">
-      <h1 id="hp-hero-title">{{ if gt (len $titleParts) 1 }}{{ index $titleParts 0 }}.<span>{{ delimit (after 1 $titleParts) ". " }}</span>{{ else }}{{ $heroTitle }}{{ end }}</h1>
+      <h1 id="hp-hero-title">{{ if gt (len $titleParts) 1 }}{{ index $titleParts 0 }}{{ trim $sep " " }}<span>{{ delimit (after 1 $titleParts) $sep }}</span>{{ else }}{{ $heroTitle }}{{ end }}</h1>
       <p class="hp-hero-sub">{{ .Params.hero_subtitle | default .Site.Params.description }}</p>
       <div class="hero-buttons">
-        {{- partial "hp-buttons.html" (dict "buttons" .Params.hero_buttons "arrow" $arrow) }}
+        {{- partial "hp-buttons.html" (dict "buttons" .Params.hero_buttons "arrow" "") }}
       </div>
     </div>
     {{- if gt (len .Params.hero_images) 1 }}
@@ -54,17 +56,6 @@
       {{- end }}
     </div>
     {{- end }}
-  </section>
-
-  <!-- KERNCIJFERS -->
-  <section class="stats-strip hp-stats" aria-label="ZC Flevo in cijfers">
-    <div class="container">
-      <dl class="stats-grid hp-stats-list">
-        {{- range .Params.stats }}
-        <div class="hp-stat"><dt class="stat-label">{{ .label }}</dt><dd class="stat-number">{{ .value }}</dd></div>
-        {{- end }}
-      </dl>
-    </div>
   </section>
 
   <!-- WELKOM: tekst uit de body van content/_index.md -->
@@ -226,7 +217,7 @@
       <h2 id="hp-final-title">{{ $closing.title }}</h2>
       <p>{{ $closing.text_before }} <a href="mailto:{{ $email }}">{{ $email }}</a> {{ $closing.text_after }}</p>
       <div class="hp-final-actions">
-        {{- partial "hp-buttons.html" (dict "buttons" .Params.hero_buttons "arrow" $arrow) }}
+        {{- partial "hp-buttons.html" (dict "buttons" (.Params.closing_buttons | default .Params.hero_buttons) "arrow" $arrow) }}
       </div>
     </div>
   </section>
@@ -234,11 +225,13 @@
 </div>
 {{ end }}
 
-{{- /* Knoppen uit hero_buttons (ook gebruikt in de slotsectie) */ -}}
+{{- /* Knoppen uit hero_buttons en closing_buttons */ -}}
 {{- define "partials/hp-buttons.html" -}}
   {{- range .buttons -}}
     {{- if eq .style "primary" }}
         <a class="btn btn-primary" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }} {{ $.arrow }}</a>
+    {{- else if eq .style "link" }}
+        <a class="hp-hero-link" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }}</a>
     {{- else }}
         <a class="btn btn-outline" href="{{ .url | strings.TrimPrefix "/" | relURL }}">{{ .text }}</a>
     {{- end -}}

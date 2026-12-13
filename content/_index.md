@@ -22,9 +22,9 @@ menu:
 # HERO: de grote foto bovenaan met titel en knoppen
 # --------------------------------------------------------------------------
 hero_tag: "Vliegveld Terlet · Arnhem"
-# Een punt gevolgd door een spatie zet de rest van de titel op een nieuwe regel.
-hero_title: "Zweef mee. Voel de vrijheid."
-hero_subtitle: "ZC Flevo is een actieve zweefvliegclub vanuit Vliegveld Terlet bij Arnhem. Geen motor, puur vliegen op thermiek."
+# Een punt of vraagteken gevolgd door een spatie zet de rest van de titel op een nieuwe regel.
+hero_title: "Zelf leren zweefvliegen? Begin met de kennismakingsstage."
+hero_subtitle: "Twee vliegdagen, 6 starts met een instructeur, € 180. Word je lid, dan wordt het bedrag verrekend."
 
 # Wisselende hero-foto's (elke 7 seconden een zachte overgang).
 # - Foto toevoegen: zet het bestand in assets/images/home/ en voeg hieronder
@@ -54,33 +54,24 @@ hero_images:
     position_mobile: "55% 50%"
     alt: "De ASK-21 PH-1382 van ZC Flevo op het gras onder een donkere wolkenlucht met doorbrekende zon"
 
-# Knoppen in de hero. Deze knoppen staan ook onderaan de pagina (slotsectie).
-# style: "primary" = rode knop met pijl, "outline" = witte omlijnde knop.
+# Knoppen in de hero.
+# style: "primary" = rode knop, "outline" = witte omlijnde knop, "link" = onderstreepte tekstlink.
 hero_buttons:
+  - text: "Bekijk de stage"
+    url: "/de-mogelijkheden/kennismakingsstage/"
+    style: "primary"
+  - text: "Of stel eerst een vraag"
+    url: "/contact/"
+    style: "link"
+
+# Knoppen in de slotsectie onderaan de pagina (zelfde stijlen als hierboven).
+closing_buttons:
   - text: "Meer over de stage"
     url: "/de-mogelijkheden/kennismakingsstage/"
     style: "primary"
   - text: "Neem contact op"
     url: "/contact/"
     style: "outline"
-
-# --------------------------------------------------------------------------
-# KERNCIJFERS: de blauwe balk onder de hero
-# icon kan zijn: "kalender", "zweefvliegtuig", "route" of "blad".
-# --------------------------------------------------------------------------
-stats:
-  - value: "1972"
-    label: "Opgericht"
-    icon: "kalender"
-  - value: "7"
-    label: "Zweefvliegtuigen"
-    icon: "zweefvliegtuig"
-  - value: "1000+"
-    label: "km per vlucht mogelijk"
-    icon: "route"
-  - value: "0"
-    label: "gram CO₂ uitstoot"
-    icon: "blad"
 
 # --------------------------------------------------------------------------
 # WELKOM: links het label en de kop, rechts de tekst onderaan dit bestand
