@@ -45,10 +45,14 @@ hero_images:
     position: "50% 38%"
     position_mobile: "52% 50%"
     alt: "Een wit zweefvliegtuig vliegt laag over het gras van de heide tegen een strakblauwe lucht"
-  - src: "lierstart-ls7wl.jpg"
-    position: "50% 50%"
-    position_mobile: "42% 50%"
-    alt: "Een lid van ZC Flevo in de cockpit van de LS7-wl tijdens een lierstart"
+  - src: "discus-blauwe-lucht.jpg"
+    position: "50% 60%"
+    position_mobile: "40% 50%"
+    alt: "De Duo Discus PH-1210 van ZC Flevo in de lucht met een lid in de cockpit, een tweede toestel vliegt erachter"
+  - src: "ask21-wolkenlucht.jpg"
+    position: "50% 55%"
+    position_mobile: "55% 50%"
+    alt: "De ASK-21 PH-1382 van ZC Flevo op het gras onder een donkere wolkenlucht met doorbrekende zon"
 
 # Knoppen in de hero. Deze knoppen staan ook onderaan de pagina (slotsectie).
 # style: "primary" = rode knop met pijl, "outline" = witte omlijnde knop.
