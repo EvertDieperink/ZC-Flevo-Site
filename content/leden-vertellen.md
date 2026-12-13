@@ -1,8 +1,8 @@
 ---
 title: "Leden vertellen"
 description: "Lees waarom onze leden zo enthousiast zijn over zweefvliegen bij ZC Flevo."
-header_image: "/images/kop-leden-vertellen.jpg"
-header_position: "50% 46%"
+header_image: "/images/DSC_3444.jpg"
+header_position: "60% 18%"
 menu:
   main:
     parent: "onze-club"

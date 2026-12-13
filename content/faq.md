@@ -15,7 +15,7 @@ faqs:
   - q: "Kan ik een proefvlucht maken?"
     a: "Ja, maar alleen na vooraf contact opnemen via {email}. Vluchten zijn bedoeld voor serieus geïnteresseerde potentiële leden. Wij bieden geen commerciële rondvluchten of cadeauvluchten aan."
   - q: "Is zweefvliegen duur?"
-    a: "Zweefvliegen is een van de betaalbaardere vormen van luchtvaart. Doordat de club door de leden zelf wordt gerund, zijn de kosten laag. Je betaalt een jaarlijkse contributie, en daarin zijn alle vluchten inbegrepen."
+    a: "Zweefvliegen is een van de betaalbaardere vormen van luchtvaart. Doordat de club door de leden zelf wordt gerund, zijn de kosten laag. Je betaalt een jaarlijkse contributie en een startabonnement, en daarmee maak je onbeperkt lierstarts. Alleen solisten en brevethouders betalen bij lange vluchten een kleine thermiektoeslag."
   - q: "Heb ik een rijbewijs nodig?"
     a: "Nee, een rijbewijs is geen vereiste. Clubleden rijden regelmatig samen; er zijn carpool-lijsten en app-groepen beschikbaar voor wie zelf geen vervoer heeft."
   - q: "Hoeveel tijd kost het lidmaatschap?"
@@ -58,7 +58,7 @@ Ja, maar alleen na **vooraf contact opnemen** via {{< email >}}. Vluchten zijn b
 
 ## Is zweefvliegen duur?
 
-Zweefvliegen is een van de **betaalbaardere vormen van luchtvaart**. Doordat de club door de leden zelf wordt gerund, zijn de kosten laag. Je betaalt een jaarlijkse contributie, en daarin zijn alle vluchten inbegrepen.
+Zweefvliegen is een van de **betaalbaardere vormen van luchtvaart**. Doordat de club door de leden zelf wordt gerund, zijn de kosten laag. Je betaalt een jaarlijkse contributie en een startabonnement, en daarmee maak je onbeperkt lierstarts. Alleen solisten en brevethouders betalen bij lange vluchten een kleine thermiektoeslag.
 
 ---
 
@@ -70,7 +70,7 @@ Nee, een rijbewijs is geen vereiste. Clubleden rijden regelmatig samen; er zijn 
 
 ## Hoeveel tijd kost het lidmaatschap?
 
-Een vliegdag duurt de hele dag (ca. 9:00 tot zonsondergang). Hoe vaak je komt is aan jou: sommige leden komen elke weekend, anderen minder frequent. Hoe vaker je komt, hoe sneller je leert vliegen.
+Een vliegdag duurt de hele dag (ca. 9:00 tot zonsondergang). Hoe vaak je komt is aan jou: sommige leden komen elk weekend, anderen minder frequent. Hoe vaker je komt, hoe sneller je leert vliegen.
 
 ---
 

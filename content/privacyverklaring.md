@@ -30,22 +30,23 @@ Wij zien geaggregeerd hoeveel bezoekers er per pagina komen, vanaf welke verwijz
 
 Het dashboard met onze statistieken is openbaar: kijk gerust mee op [zcflevo.goatcounter.com](https://zcflevo.goatcounter.com). Meer over hoe GoatCounter omgaat met privacy: [goatcounter.com/help/privacy](https://www.goatcounter.com/help/privacy).
 
-### 2b. Contact- en inschrijfformulieren
+### 2b. Inschrijfformulier
 
-Op onze contactpagina en op de Hoogvliegers-actiepagina staan formulieren. Wanneer je deze invult en op verzenden klikt:
+Op de Hoogvliegers-actiepagina staat een inschrijfformulier. Wanneer je dit invult en op verzenden klikt:
 
 - Opent het formulier **jouw eigen e-mailprogramma** met de gegevens al ingevuld
 - Pas wanneer jij in je eigen e-mailprogramma op verzenden klikt, ontvangen wij die e-mail
 - Wij gebruiken de gegevens **uitsluitend** om je vraag te beantwoorden of je inschrijving te verwerken
 - Wij bewaren je mail zolang als nodig is voor de afhandeling
 
-Er staat dus **geen tussenliggende server**: de formulieren versturen niets achter de schermen.
+Er staat dus **geen tussenliggende server**: het formulier verstuurt niets achter de schermen.
 
 ### 2c. Externe diensten die op een paar pagina's worden geladen
 
 Een paar pagina's laden inhoud van derden. Wanneer je zo'n pagina bezoekt, doet jouw browser een request naar die dienst, waarbij **jouw IP-adres en browser-info** door die dienst worden ontvangen:
 
 - **Mapbox** op de contactpagina (interactieve kaart van Vliegveld Terlet). Privacybeleid: [mapbox.com/legal/privacy](https://www.mapbox.com/legal/privacy)
+- **YouTube** op de pagina Kom een keer kijken (ingesloten video, via youtube-nocookie.com). Privacybeleid: [policies.google.com/privacy](https://policies.google.com/privacy)
 - **DSA Startplank** op de vluchtenoverzicht-pagina (live vluchtdata via Firebase, gehost door Google)
 - **Open Glider Network (OGN)** op dezelfde pagina (FLARM-vluchtdata via flightbook.glidernet.org)
 - **Glide &amp; Seek** op dezelfde pagina (ingesloten live-kaart van glideandseek.com)
@@ -54,7 +55,7 @@ Wij hebben geen invloed op hoe deze partijen jouw gegevens verwerken. Bezoek je 
 
 ## 3. Cookies
 
-Onze website plaatst **zelf geen cookies**. Externe diensten die we inbedden (zoals Mapbox of Glide &amp; Seek) plaatsen mogelijk wel cookies wanneer je een pagina bezoekt waarop deze diensten worden geladen. Je kunt deze cookies in je browser blokkeren of verwijderen.
+Onze website plaatst **zelf geen cookies**. Externe diensten die we inbedden (zoals Mapbox, YouTube of Glide &amp; Seek) plaatsen mogelijk wel cookies wanneer je een pagina bezoekt waarop deze diensten worden geladen. Je kunt deze cookies in je browser blokkeren of verwijderen.
 
 ## 4. Jouw rechten (AVG)
 

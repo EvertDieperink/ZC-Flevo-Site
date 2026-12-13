@@ -19,7 +19,7 @@ De stage omvat **6 starts met instructeur**, meestal verdeeld over twee vliegdag
 
 ## Hoe werkt het?
 
-1. **Aanmelden:** vul je persoonsgegevens in via deze website en maak het stagegeld over op de clubrekening onder vermelding van je naam.
+1. **Aanmelden:** stuur je naam, adres, telefoonnummer en geboortedatum naar {{< email >}} en maak het stagegeld van € 180 over op NL58 INGB 0005 4400 94 t.n.v. Zweefvliegclub Flevo, onder vermelding van je naam.
 2. **Vliegdag plannen:** stuur een mail naar {{< email >}} om een afspraak te maken voor je eerste vliegdag.
 3. **Stage volgen:** je draait twee volledige dagen mee, vliegt 6 starts met een instructeur en maakt kennis met alle aspecten van de club.
 4. **Beslissing:** na afloop meld je per mail aan {{< email >}} of je verder wilt als clublid. De penningmeester stuurt je vervolgens een lidmaatschapsfactuur.

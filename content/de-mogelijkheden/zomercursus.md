@@ -1,6 +1,6 @@
 ---
 title: "Zomercursus"
-description: "ZC Flevo organiseert in 2026 weer een zweefvlieg zomercursus: een intensieve manier om in korte tijd veel vliegervaring op te doen."
+description: "ZC Flevo organiseert een zweefvliegzomercursus: een intensieve manier om in korte tijd veel vliegervaring op te doen."
 header_image: "/images/kop-zomercursus.jpg"
 header_position: "50% 50%"
 menu:
@@ -9,9 +9,9 @@ menu:
     weight: 34
 ---
 
-## Zomercursus 2026
+## Zomercursus
 
-**Goed nieuws: in 2026 organiseert ZC Flevo weer een zomercursus!** Een intensieve cursus tijdens de zomervakantie is een van de mooiste manieren om in korte tijd veel vliegervaring op te doen.
+**ZC Flevo organiseert in de zomer een zomercursus.** Een intensieve cursus tijdens de zomervakantie is een van de mooiste manieren om in korte tijd veel vliegervaring op te doen.
 
 ## Wat houdt een zomercursus in?
 
@@ -27,7 +27,7 @@ De zomercursus is bij uitstek geschikt voor wie:
 
 ## Praktische informatie
 
-De exacte data en het aantal beschikbare plekken voor de zomercursus van 2026 worden binnenkort bekendgemaakt.
+De exacte data en het aantal beschikbare plekken voor de zomercursus worden binnenkort bekendgemaakt.
 
 ### Kosten
 
