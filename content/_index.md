@@ -218,8 +218,8 @@ closing:
   title: "Klaar voor waypoint 1?"
   text_before: "Neem contact op via"
   text_after: "of lees meer op deze site."
-  image: "leden-startplaats.jpg"
-  image_position: "50% 55%"
+  image: "boven-meer.jpg"
+  image_position: "50% 72%"
   image_position_mobile: "62% 50%"
 ---
 
