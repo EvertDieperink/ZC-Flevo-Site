@@ -122,9 +122,9 @@ function renderEmpty(dateStr) {
 function renderError(dateStr) {
   const fallback = `https://flightbook.glidernet.org/logbook/${ICAO}/${dateStr}`;
   return `<div class="flights-error">
-    <p>⚠️ Vluchtdata kon niet worden geladen.</p>
+    <p>Vluchtdata kon niet worden geladen.</p>
     <a href="${fallback}" target="_blank" rel="noopener" class="btn btn-blue">
-      Bekijk op flightbook.glidernet.org &rarr;
+      Bekijk op flightbook.glidernet.org
     </a>
   </div>`;
 }

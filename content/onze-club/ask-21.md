@@ -50,11 +50,11 @@ De ASK-21 is ontworpen door Rudolf Kaiser en gebouwd door Alexander Schleicher i
 - **Callsign:** YW
 - **Bouwjaar:** 1994
 - **Thuisbasis:** Vliegveld Terlet
-- **Startmethode:** elektrische lier (ESW-2b), zie de [vlootpagina]({{< url "/onze-club/vloot/" >}})
+- **Startmethode:** elektrische lier (ESW-2b), zie de [vlootpagina](/onze-club/vloot/)
 - **Gebruik:** basisopleiding, eerste keer solo, kennismakingsvluchten
 
 <p class="note">De gegevens hierboven zijn indicatief en afkomstig uit de openbare fabrieksspecificaties. Voor operationele waarden geldt altijd het vlieghandboek van PH-1382.</p>
 
 ## Meer weten?
 
-Wil je zelf in de ASK-21 stappen? Kijk bij [kennismaken]({{< url "/de-mogelijkheden/kennismaken/" >}}) of neem contact met ons op via {{< email >}}.
+Wil je zelf in de ASK-21 stappen? Kijk bij [kennismaken](/de-mogelijkheden/kennismaken/) of neem contact met ons op via {{< email >}}.

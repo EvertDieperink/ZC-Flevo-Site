@@ -45,7 +45,7 @@ De overgangstrainer voor meer zelfstandig vliegen. De Junior is eenvoudig te vli
 
 <img src="{{< url "/images/vloot-ls4b-landing.jpg" >}}" alt="Rolladen-Schneider LS4-b (YS) van ZC Flevo" loading="lazy">
 
-Een geavanceerd prestatie-toestel voor ervaren piloten. Uitstekend geschikt voor XC (cross-country) vluchten.
+Een geavanceerd prestatietoestel voor ervaren piloten. Uitstekend geschikt voor XC-vluchten (cross-country).
 
 - **Spanwijdte:** 15 m
 - **Maximale snelheid:** 270 km/h
@@ -57,7 +57,7 @@ Een geavanceerd prestatie-toestel voor ervaren piloten. Uitstekend geschikt voor
 
 <img src="{{< url "/images/vloot-ls7wl-heide.jpg" >}}" alt="Rolladen-Schneider LS7-wl (YZ) van ZC Flevo" loading="lazy">
 
-Veelzijdig prestatie-toestel dat zowel voor lokaal vliegen als voor competitie en lange afstandsvluchten geschikt is.
+Veelzijdig prestatietoestel dat zowel voor lokaal vliegen als voor competitie en langeafstandsvluchten geschikt is.
 
 - **Spanwijdte:** 15 m
 - **Maximale snelheid:** 270 km/h
@@ -69,12 +69,12 @@ Veelzijdig prestatie-toestel dat zowel voor lokaal vliegen als voor competitie e
 
 <img src="{{< url "/images/vloot-discus2b-cockpit.jpg" >}}" alt="Discus 2b (YF) van ZC Flevo" loading="lazy">
 
-Een wedstrijdtoestel met waterballast voor extra prestaties. Voorbehouden voor brevetteerde (SPL) piloten.
+Een wedstrijdtoestel met waterballast voor extra prestaties. Voorbehouden voor gebrevetteerde (SPL) piloten.
 
 - **Spanwijdte:** 15 m
 - **Maximale snelheid:** 250 km/h
 - **Beste glijgetal:** ~45
-- **Gebruik:** Competitie, gevorderde XC vluchten
+- **Gebruik:** Competitie, gevorderde XC-vluchten
 - **Bijzonderheid:** Waterballast voor optimale prestaties
 
 ## Tweepersoons prestatiemachines
@@ -97,7 +97,7 @@ Onze nieuwste aanwinst. Een moderne tweezitter met ingebouwde hulpmotor voor noo
 
 <img src="{{< url "/images/vloot-dg1000s.jpg" >}}" alt="DG-1000S (YE) van ZC Flevo" loading="lazy">
 
-Prestatie-tweezitter voor gevorderde vliegers. Voorbehouden voor gebreveteerde leden.
+Prestatie-tweezitter voor gevorderde vliegers. Voorbehouden voor gebrevetteerde leden.
 
 - **Spanwijdte:** 18/20 m (variabel)
 - **Maximale snelheid:** 270 km/h

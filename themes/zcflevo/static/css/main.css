@@ -2402,14 +2402,19 @@ body.nav-open { overflow: hidden; }
   .hp-club-row { grid-template-columns: 1fr; gap: 1.25rem; }
 }
 @media (max-width: 560px) {
-  .hp-hero { height: auto; min-height: 440px; display: flex; }
-  .hp-hero-content { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; height: auto; width: 100%; padding-top: 2rem; padding-bottom: 3rem; }
+  /* Telefoon: foto als strook bovenaan, tekst eronder op donkerblauw,
+     zodat de tekst nooit over het toestel valt. */
+  .hp-hero { height: auto; min-height: 0; display: flex; flex-direction: column; background: var(--bg-dark); }
+  .hp-hero-slides { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 10; flex: none; }
   .hp-hero-img { object-position: var(--pos-m, var(--pos, 50% 50%)); }
   .hp-hero-slide .hp-hero-shade,
-  .hp-hero-slide[data-shade="warm"] .hp-hero-shade { background: linear-gradient(180deg, rgba(12,30,50,.78) 0%, rgba(12,30,50,.4) 45%, rgba(12,30,50,.1) 60%, rgba(12,30,50,.6) 100%); }
-  .hp-hero .hero-buttons { margin-top: auto; align-self: stretch; flex-direction: column; align-items: stretch; gap: 0.5rem; }
+  .hp-hero-slide[data-shade="warm"] .hp-hero-shade { background: linear-gradient(0deg, rgba(12,30,50,.45) 0%, rgba(12,30,50,0) 30%); }
+  .hp-hero-dots { top: calc(100vw * 10 / 16 - 40px); bottom: auto; }
+  .hp-hero-content { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; height: auto; width: 100%; padding-top: 1.5rem; padding-bottom: 2rem; }
+  .hero.hp-hero h1, .hero.hp-hero .hp-hero-sub, .hp-hero-link { text-shadow: none; }
+  .hp-hero .hero-buttons { align-self: stretch; flex-direction: column; align-items: stretch; gap: 0.5rem; }
   .hp-hero-link { justify-content: center; }
-  .hero.hp-hero h1 { font-size: 1.9rem; }
+  .hero.hp-hero h1 { font-size: 1.85rem; }
   /* Alle losse knoppen op de homepage op een telefoon even breed: de volle breedte */
   .hp-home .btn { width: 100%; max-width: none; text-align: center; }
   .hp-welcome-lead p { font-size: 1.0625rem; }

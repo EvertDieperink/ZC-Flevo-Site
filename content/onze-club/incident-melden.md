@@ -69,6 +69,6 @@ Bij **ernstige ongevallen** kan de **Onderzoeksraad voor Veiligheid (OVV)** ook 
 
 ## Vragen of twijfels?
 
-Niet zeker of je iets moet melden, of of het ook bij ABL & OVV moet? Bespreek het met een instructeur, met de veiligheidsfunctionaris van de club, of stuur een mail naar {{< email >}}. We helpen je graag verder.
+Niet zeker of je iets moet melden, of dat het ook bij ABL & OVV moet? Bespreek het met een instructeur, met de veiligheidsfunctionaris van de club, of stuur een mail naar {{< email >}}. We helpen je graag verder.
 
 > Een melding is geen aanklacht. Het is een investering in een veiligere club.

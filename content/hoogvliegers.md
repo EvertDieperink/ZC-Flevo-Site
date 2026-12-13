@@ -4,7 +4,7 @@ description: "Maak een zweefvlucht bij ZC Flevo en sponsor met je start het werk
 ---
 
 <div class="hoogvliegers-hero">
-  <p class="hoogvliegers-slogan">Jij vliegt mee, een kind krijgt zijn vleugels ✈️</p>
+  <p class="hoogvliegers-slogan">Jij vliegt mee, een kind krijgt zijn vleugels</p>
 </div>
 
 ## Twee vluchten, één doel
@@ -51,7 +51,7 @@ Je schrijft je in via onderstaand formulier. Wij nemen contact met je op om een 
 
 <div class="contact-detail">
   <div class="contact-detail-icon">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6.5a7 7 0 1 0 0 11"/><line x1="4" y1="10" x2="14" y2="10"/><line x1="4" y1="14" x2="14" y2="14"/></svg>
   </div>
   <div class="contact-detail-text">
     <strong>Kosten</strong>

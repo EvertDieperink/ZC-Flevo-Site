@@ -46,9 +46,9 @@ hero_images:
     position_mobile: "52% 50%"
     alt: "Een wit zweefvliegtuig vliegt laag over het gras van de heide tegen een strakblauwe lucht"
   - src: "discus-blauwe-lucht.jpg"
-    position: "50% 60%"
+    position: "50% 38%"
     position_mobile: "40% 50%"
-    alt: "De Duo Discus PH-1210 van ZC Flevo in de lucht met een lid in de cockpit, een tweede toestel vliegt erachter"
+    alt: "De Discus 2b PH-1210 van ZC Flevo in de lucht met een lid in de cockpit, een tweede toestel vliegt erachter"
   - src: "ask21-wolkenlucht.jpg"
     position: "50% 55%"
     position_mobile: "55% 50%"
@@ -96,7 +96,7 @@ route:
 stage_callout:
   label: "Zo start je bij ZC Flevo"
   title: "Iedereen begint met de kennismakingsstage"
-  text: "Wil je leren zweefvliegen bij ZC Flevo? Dan begin je met de kennismakingsstage: 6 starts in 2 dagen, begeleid door een instructeur. Voor €180 ontdek je hoe het er bij ons aan toegaat. De stage is volledig vrijblijvend, je beslist na afloop zelf of je lid wilt worden. Word je lid, dan wordt het volledige bedrag verrekend als korting op je inschrijfgeld."
+  text: "Wil je leren zweefvliegen bij ZC Flevo? Dan begin je met de kennismakingsstage: 6 starts in 2 dagen, begeleid door een instructeur. Voor € 180 ontdek je hoe het er bij ons aan toegaat. De stage is volledig vrijblijvend, je beslist na afloop zelf of je lid wilt worden. Word je lid, dan wordt het volledige bedrag verrekend als korting op je inschrijfgeld."
   # De drie feitjes in het kader boven de tekst
   facts:
     - value: "6"
@@ -117,7 +117,7 @@ stage_callout:
 pricing:
   head: "Lid worden"
   label: "Onbeperkt vliegen"
-  title: "Onbeperkt zweefvliegen vanaf €806 per jaar"
+  title: "Onbeperkt zweefvliegen vanaf € 806 per jaar"
   description: "Inclusief vlieglessen en opleiding tot brevet, onbeperkt starten en gebruik van alle clubvliegtuigen."
   cta_text: "Bekijk alle kosten"
   cta_url: "/de-mogelijkheden/lidmaatschap/"

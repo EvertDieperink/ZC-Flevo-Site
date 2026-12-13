@@ -131,9 +131,9 @@ function renderEmpty(dateStr) {
 
 function renderError() {
   return `<div class="flights-error">
-    <p>&#x26A0;&#xFE0F; Startlijst kon niet worden geladen.</p>
+    <p>Startlijst kon niet worden geladen.</p>
     <a href="https://dsa-startplank.firebaseapp.com/actief" target="_blank" rel="noopener" class="btn btn-blue">
-      Bekijk op DSA Startplank &rarr;
+      Bekijk op DSA Startplank
     </a>
   </div>`;
 }

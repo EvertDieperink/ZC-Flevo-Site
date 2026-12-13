@@ -30,7 +30,7 @@ Ben je nieuwsgierig? Dat begrijpen we. Je kunt contact opnemen met onze secretar
 
 - Vluchten zijn bedoeld voor serieus geïnteresseerden; we bieden **geen commerciële rondvluchten of cadeauvluchten** aan
 - Maak **altijd eerst een afspraak per mail** vóór je bezoek
-- Minimum leeftijd om te starten met de opleiding: **14 jaar**
+- Minimumleeftijd om te starten met de opleiding: **14 jaar**
 - Voor het behalen van het vliegbrevet: **16 jaar** + medische keuring
 
 ## Wil je starten?
