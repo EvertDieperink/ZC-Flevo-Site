@@ -1,3 +1,5 @@
+![Logo van ZC Flevo](.github/zc-flevo-logo.png)
+
 # Handleiding: website bewerken via GitHub
 
 *Voor clubleden van Zweefvliegclub Flevo*
@@ -72,7 +74,7 @@ bedoelde.
 ### Stap 1: open een issue
 
 Ga naar het tabblad
-[**Issues**](https://github.com/EvertDieperink/zcflevo-site/issues) en
+[**Issues**](https://github.com/EvertDieperink/ZC-Flevo-Site/issues) en
 klik op **New issue**.
 
 ### Stap 2: schrijf wat je wilt, met @claude erin
@@ -156,7 +158,7 @@ publiceren.
 ### Stap 1: Open de repository
 
 Ga naar
-[github.com/EvertDieperink/zcflevo-site](https://github.com/EvertDieperink/zcflevo-site)
+[github.com/EvertDieperink/ZC-Flevo-Site](https://github.com/EvertDieperink/ZC-Flevo-Site)
 en log in. Je ziet een lijst met mappen en bestanden.
 
 ### Stap 2: Navigeer naar het juiste bestand
@@ -351,7 +353,7 @@ staat (1–2 minuten na opslaan).
 ### Ik krijg een e-mail bij elk issue en elke reactie van de bot. Kan dat uit?
 
 Ja. Ga naar de
-[repository-pagina](https://github.com/EvertDieperink/zcflevo-site), klik
+[repository-pagina](https://github.com/EvertDieperink/ZC-Flevo-Site), klik
 rechtsboven op de knop **Watch** (belletje) en kies **Ignore**. Je krijgt
 dan geen e-mails meer van deze repository. Alles blijft gewoon zichtbaar
 op GitHub zelf, en de bot doet zijn werk ook zonder dat jij de mails leest.
